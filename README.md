@@ -1,190 +1,298 @@
-# 👋 Hi, I'm Bebongnchu Yannick
 
-### Software Engineer | Embedded Systems | Industrial Automation | AI Integration
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  Bebongnchu Yannick — GitHub Profile README                  ║
+  ║  "Think. Engineer. Build. Innovate."                         ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
 
-I am a Software Engineer passionate about designing, developing, and building technology that solves real-world problems.
+<div align="center">
 
-My interests span **embedded systems, industrial automation, intelligent software, artificial intelligence, and full-stack application development**. I enjoy understanding how technology works beneath the surface, from low-level hardware interactions and firmware to distributed systems, backend architectures, and user-facing applications.
+<!-- Animated hero banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Bebongnchu%20Yannick&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20Industrial%20Automation%20%E2%80%A2%20AI&descAlignY=58&descSize=16" alt="Header banner" />
 
-I believe in continuous learning, engineering excellence, and building systems that are reliable, scalable, secure, and useful.
+<!-- Animated typing line -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Embedded+Systems;Industrial+Automation+%7C+IoT;Building+EV+Charging+Infrastructure;Rust+%7C+C%2FC%2B%2B+%7C+Python+%7C+TypeScript;Turning+ideas+into+technology%2C+one+project+at+a+time." alt="Typing SVG" />
+</a>
 
-- 🔭 **Currently:** Embedded Systems Trainee at Clemios, working towards deeper expertise in embedded firmware and EV charging infrastructure.
-- ⚡ **Engineering interests:** Embedded Systems, Industrial Automation, IoT, AI Integration, and Distributed Systems.
-- 🧠 **Currently exploring:** Rust, C/C++, Linux systems programming, OCPP, and industrial communication architectures.
-- 🏗️ **Building:** Developer tools, educational technology, and software systems with practical real-world applications.
-- 🎓 **Background:** Computer Software Engineering, Huawei Datacom, and full-stack software development.
-- 🌍 **Based in:** Cameroon.
-- 🎯 **Long-term vision:** Building intelligent, interconnected, and secure technology solutions that make a meaningful impact.
+<!-- Social & contact badges -->
+<p>
+  <a href="https://www.linkedin.com/in/bebongnchu-yannick/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:bebongnchuy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://portfolio-v1-h66z.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/BebsYanski"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<!-- Profile views + followers + stars -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=BebsYanski&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/BebsYanski?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/BebsYanski?label=Stars&style=for-the-badge&color=0e75b6" alt="Stars" />
+</p>
+
+</div>
 
 ---
 
-## 🚀 Technical Skills & Technologies
+## 👋 About Me
 
-My technical interests cover multiple layers of the software and hardware ecosystem.
+I am a **Software Engineer** passionate about designing, developing, and building technology that solves real-world problems.
 
-### Programming Languages
+My interests span **embedded systems, industrial automation, intelligent software, artificial intelligence, and full-stack application development**. I enjoy understanding how technology works beneath the surface — from low-level hardware interactions and firmware to distributed systems, backend architectures, and user-facing applications.
 
-\<p>   \<img src="[https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white](https://img.shields.io/badge/Rust-000000?style=for-the-badge\&logo=rust\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge\&logo=gnubash\&logoColor=white)" /> \</p>
+I believe in **continuous learning, engineering excellence, and building systems** that are reliable, scalable, secure, and useful.
 
-### Frameworks & Development
+```yaml
+name:       Bebongnchu Yannick
+role:       Software Engineer
+location:   Cameroon 🇨🇲
+focus:      Embedded Systems · Industrial Automation · AI Integration
+currently:  Embedded Systems Trainee @ Clemios (EV Charging Infrastructure)
+learning:   Rust · C/C++ · Linux Systems Programming · OCPP
+building:   Developer tools · EdTech · Real-world systems
+vision:     Intelligent, interconnected, secure technology that matters
+```
 
-\<p>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge\&logo=tauri\&logoColor=white)" /> \</p>
+---
 
-### Embedded Systems & Industrial Technologies
+## 🧭 Quick Facts
 
-- Embedded firmware development with C, C++, and Rust.
-- Microcontrollers and hardware-software integration.
-- ESP32 and Arduino development.
-- EV charging infrastructure and charging communication systems.
-- Open Charge Point Protocol (OCPP).
-- Industrial automation and control systems.
-- Internet of Things (IoT) and Industrial IoT (IIoT).
-- Edge computing and AI integration.
+<table>
+  <tr>
+    <td>🔭 <b>Currently</b></td>
+    <td>Embedded Systems Trainee at <b>Clemios</b> — EV charging firmware & infrastructure</td>
+  </tr>
+  <tr>
+    <td>⚡ <b>Interests</b></td>
+    <td>Embedded Systems · Industrial Automation · IoT · AI Integration · Distributed Systems</td>
+  </tr>
+  <tr>
+    <td>🧠 <b>Exploring</b></td>
+    <td>Rust · C/C++ · Linux Systems Programming · OCPP · Industrial Communication</td>
+  </tr>
+  <tr>
+    <td>🏗️ <b>Building</b></td>
+    <td>Developer tools · Educational technology · Practical software systems</td>
+  </tr>
+  <tr>
+    <td>🎓 <b>Background</b></td>
+    <td>Computer Software Engineering · Huawei Datacom · Full-Stack Development</td>
+  </tr>
+  <tr>
+    <td>🌍 <b>Based in</b></td>
+    <td>Cameroon</td>
+  </tr>
+  <tr>
+    <td>🎯 <b>Vision</b></td>
+    <td>Building intelligent, interconnected, and secure technology solutions</td>
+  </tr>
+</table>
 
-### Databases & Data Technologies
+---
 
-\<p>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" /> \</p>
+## 🛠️ Tech Stack
 
-### Development Tools & Infrastructure
+<div align="center">
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
-\</p>
+### 💻 Languages
+<img src="https://skillicons.dev/icons?i=rust,c,cpp,python,java,js,ts,bash&theme=dark&perline=8" alt="Languages" />
 
-### Architecture & Engineering Concepts
+### 🧩 Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,fastapi,flask,tauri&theme=dark&perline=7" alt="Frameworks" />
 
-- Object-Oriented and Functional Programming.
-- RESTful APIs and backend engineering.
-- Modular software architecture.
-- Distributed systems and asynchronous communication.
-- Database design and data persistence.
-- System integration and interoperability.
-- Software testing, validation, and debugging.
-- Secure and maintainable software development.
+### 🗄️ Databases
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark&perline=4" alt="Databases" />
+
+### ⚙️ Tools & Infrastructure
+<img src="https://skillicons.dev/icons?i=linux,git,github,docker,vscode,postman,bash,nginx&theme=dark&perline=8" alt="Tools" />
+
+</div>
+
+---
+
+## 🔬 Embedded Systems & Industrial Technologies
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+**Firmware & Hardware**
+- Embedded firmware in C, C++, Rust
+- Microcontroller & hardware integration
+- ESP32 · Arduino · STM32
+- Low-level I/O, protocols & drivers
+
+</td>
+    <td width="50%" valign="top">
+
+**Industrial & IoT**
+- EV charging infrastructure
+- Open Charge Point Protocol (OCPP 2.0.1 / 2.1)
+- Industrial automation & control
+- IoT / IIoT · Edge computing
+- AI at the edge
+
+</td>
+  </tr>
+</table>
 
 ---
 
 ## 🏗️ Engineering Focus & Current Projects
 
-I am particularly interested in building systems that connect software, hardware, intelligence, and the physical world.
+> I build systems that connect **software, hardware, intelligence, and the physical world**.
 
-### 1. Embedded Systems & EV Charging Infrastructure
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-Exploring the engineering behind intelligent charging infrastructure and connected devices.
+### ⚡ EV Charging & Embedded
+- Rust-based backend & gateways
+- OCPP 2.0.1 / 2.1 communication
+- Charging station interoperability
+- Firmware & hardware integration
 
-Areas of interest:
+</td>
+    <td width="50%" valign="top">
 
-- Rust-based backend and gateway development.
-- OCPP 2.0.1 and OCPP 2.1.
-- Charging station communication and interoperability.
-- Firmware development and hardware integration.
-- Reliable communication and distributed system architectures.
+### 🧰 Developer Tools & Desktop Apps
+- Cross-platform desktop applications
+- Rust-powered application backends
+- TypeScript + React interfaces
+- Local-first software with SQLite
 
-### 2. Developer Tools & Desktop Applications
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
-Developing tools that improve software development workflows and make complex processes easier to manage.
+### 🤖 AI & Intelligent Systems
+- AI-powered automation
+- AI-assisted developer tooling
+- Edge AI & intelligent devices
+- Intelligent industrial monitoring
+- Agentic workflows & orchestration
 
-Current interests include:
+</td>
+    <td width="50%" valign="top">
 
-- Cross-platform desktop applications.
-- Rust-powered application backends.
-- TypeScript and React interfaces.
-- Local-first software and SQLite.
-- AI-assisted development workflows.
+### 📚 Technology Education
+- Documenting what I learn
+- Building educational resources
+- Explaining complex concepts clearly
+- Content on systems, programming & engineering
 
-### 3. Artificial Intelligence & Intelligent Systems
-
-Exploring practical applications of AI in software engineering and industrial environments.
-
-Areas of interest:
-
-- AI-powered automation.
-- AI-assisted developer tools.
-- Edge AI and intelligent devices.
-- Intelligent industrial monitoring.
-- AI agents and workflow orchestration.
-
-### 4. Technology Education & Knowledge Sharing
-
-I believe technology becomes more accessible when complex concepts are explained clearly.
-
-I enjoy documenting what I learn, creating educational resources, and developing content that helps others understand computer systems, programming, and engineering.
+</td>
+  </tr>
+</table>
 
 ---
 
 ## 🎓 Education & Certifications
 
-- **Bachelor of Engineering (B.Eng.)** – Computer Software Engineering, University of Buea.
-- **Huawei Certified ICT Associate (HCIA)** – Datacom.
-- **Huawei Seeds for the Future** – 2022.
+<table>
+  <tr>
+    <td>🎓 <b>B.Eng. Computer Software Engineering</b></td>
+    <td>University of Buea</td>
+  </tr>
+  <tr>
+    <td>📡 <b>Huawei Certified ICT Associate (HCIA)</b></td>
+    <td>Datacom</td>
+  </tr>
+  <tr>
+    <td>🌱 <b>Huawei Seeds for the Future</b></td>
+    <td>2022</td>
+  </tr>
+</table>
 
 ---
 
 ## 💻 Professional Background
 
-My experience includes:
+- Full-stack web application development
+- Backend engineering & API design
+- Frontend development & UI engineering
+- Technical training & software education
+- Data analysis & automation
+- Software architecture & application integration
 
-- Full-stack web application development.
-- Backend engineering and API development.
-- Frontend development and user interface engineering.
-- Technical training and software development education.
-- Data analysis and automation.
-- Software architecture and application integration.
+**Worked with:** Python · FastAPI · Flask · JavaScript · TypeScript · React · Next.js · AngularJS · NestJS
 
-I have worked with technologies including Python, FastAPI, Flask, JavaScript, TypeScript, React, Next.js, AngularJS, and NestJS.
-
-I am now expanding my engineering capabilities towards systems programming, embedded development, and industrial technology.
+**Now expanding into:** Systems programming · Embedded development · Industrial technology
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=BebsYanski&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=BebsYanski\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=BebsYanski&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=BebsYanski\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=BebsYanski&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=BebsYanski\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BebsYanski&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BebsYanski&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BebsYanski&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BebsYanski\&theme=tokyonight)" />
-\</p>
+<br/>
 
+<img src="https://streak-stats.demolab.com/?user=BebsYanski&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BebsYanski&theme=tokyonight" alt="Profile Summary" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=BebsYanski&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
+
+</div>
+
+[Profile Summary](https://profile-summary-for-github.com/user/BebsYanski)
 ---
 
 ## 🐍 Contribution Activity
 
-\<p align="center">
-&#x20; \<picture>
-&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake-dark.svg)" />
-&#x20;   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake.svg)" />
-&#x20;   \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake.svg)" />
-&#x20; \</picture>
-\</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/BebsYanski/BebsYanski/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BebsYanski&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Activity Graph" width="100%" />
+</div>
 
 ---
 
 ## 🌱 Beyond Writing Code
 
-I am interested in more than just developing applications.
+I'm interested in more than just developing applications:
 
-I enjoy:
+- 🔍 Understanding how computers and electronic systems work
+- 🏛️ Exploring software architecture and engineering principles
+- 📚 Learning new technologies and solving challenging problems
+- 🚀 Building useful products and entrepreneurial ventures
+- 🧑‍🏫 Teaching, documenting, and sharing technical knowledge
+- 🤖 Exploring the intersection of AI, automation, and engineering
 
-- Understanding how computers and electronic systems work.
-- Exploring software architecture and engineering principles.
-- Learning new technologies and solving challenging problems.
-- Building useful products and entrepreneurial ventures.
-- Teaching, documenting, and sharing technical knowledge.
-- Exploring the intersection of AI, automation, and engineering.
+> **My ultimate ambition:** to become a well-rounded engineer capable of designing and building complete technology solutions — from embedded hardware and firmware to intelligent backend systems and user-facing applications.
 
-My ultimate ambition is to become a well-rounded engineer capable of designing and building complete technology solutions, from embedded hardware and firmware to intelligent backend systems and user-facing applications.
+---
+
+## 💬 A Quote I Live By
+
+<div align="center">
+
+> *"Any sufficiently advanced technology is indistinguishable from magic."*
+> — **Arthur C. Clarke**
+
+> *"First, solve the problem. Then, write the code."*
+> — **John Johnson**
+
+</div>
 
 ---
 
@@ -192,22 +300,31 @@ My ultimate ambition is to become a well-rounded engineer capable of designing a
 
 I'm always interested in connecting with engineers, developers, innovators, and people building meaningful technology.
 
-\<p>
-&#x20; \<a href="mailto\:bebongnchuy\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/bebongnchu-yannick/](https://www.linkedin.com/in/bebongnchu-yannick/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://portfolio-v1-h66z.onrender.com/](https://portfolio-v1-h66z.onrender.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=firefox\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<div align="center">
+
+<a href="mailto:bebongnchuy@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/bebongnchu-yannick/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://portfolio-v1-h66z.onrender.com/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://github.com/BebsYanski">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Think. Engineer. Build. Innovate.\</b>
-&#x20; \<br/>
-&#x20; \<i>Turning ideas into technology, one project at a time.\</i>
-\</p>
+<div align="center">
+
+### ✨ Think. Engineer. Build. Innovate. ✨
+
+*Turning ideas into technology, one project at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=fadeIn" alt="Footer banner" />
+
+</div>
